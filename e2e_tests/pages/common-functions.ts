@@ -88,8 +88,8 @@ export async function verifyTagOnThePage(page: Page, tagName: string) {
 
 export async function verifyTagsOnThePage(page: Page, tagName: string) {
 
-    for (let i = 0; i < (await page.getByText(`${tagName}`, {exact: true}).all()).length; ++i) {
-        await expect(page.getByText(`${tagName}`, {exact: true}).nth(i)).toBeVisible();
+    for (let tag of await page.getByText(`${tagName}`, {exact: true}).all()) {
+        await expect(tag).toBeVisible();
     }
 }
 
