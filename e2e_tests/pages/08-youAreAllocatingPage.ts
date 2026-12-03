@@ -16,7 +16,7 @@ export class youAreAllocatingPage {
         }
 
         if (restricted) {
-            await commonLocators.verifyTagOnThePage(page, restricted);
+            await commonLocators.verifyTagsOnThePage(page, restricted);
         }
         
         await commonLocators.verifyPageHeadingsByName(this.page, `You're allocating`);

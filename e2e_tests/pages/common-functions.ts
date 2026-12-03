@@ -86,6 +86,13 @@ export async function verifyTagOnThePage(page: Page, tagName: string) {
     await expect(page.getByText(`${tagName}`, {exact: true})).toBeVisible();
 }
 
+export async function verifyTagsOnThePage(page: Page, tagName: string) {
+
+    for (let i = 0; i < (await page.getByText(`${tagName}`, {exact: true}).all()).length; ++i) {
+        await expect(page.getByText(`${tagName}`, {exact: true}).nth(i)).toBeVisible();
+    }
+}
+
 export async function enterEmailAddressInCombobox(page: Page, count: number = 1) {
 
     const removeButtons = page.getByRole('button', { name: 'Remove' });
@@ -132,5 +139,6 @@ export const commonLocators = {
     verifyFilledTextArea,
     clickOnRestrictedCase,
     verifyTagOnThePage,
+    verifyTagsOnThePage,
     enterEmailAddressInCombobox
 };
