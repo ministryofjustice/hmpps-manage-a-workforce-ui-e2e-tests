@@ -50,9 +50,15 @@ export class allocateToAProbationPractitionerPage {
         await commonLocators.clickOnButtonByName(this.page, 'Continue');       
     }
 
-    async verifyContractedHoursAndReductions(mode: 'headless' | 'headed', page: Page) {
+    async screenshotContractedHoursAndReductions(mode: 'headless' | 'headed', page: Page) {
 
-        //*[@id="practitioners-table"]/tbody/tr[1]/td[8]
+        if (mode === 'headless') {
+            await expect(page).toHaveScreenshot('actual-practitionerReductions.png', {
+                fullPage: true
+            });
+        } else {
+            console.log('practitionerReductions - Skipping screenshot assertion in headed mode');
+        }
     }
 
     async verifyContractedHours(page: Page, row: number, expectedContractedHours: string) {
@@ -80,7 +86,7 @@ export class allocateToAProbationPractitionerPage {
             let expectedReductionReason = expectedReductions[i][0];
             let expectedReductionHoursAndDate = expectedReductions[i][1];
 
-            const actualReductionReason = page.locator(this.workloadRowLocator + row + this.workloadReductionLocator + (i + 1) + ']/h4');            
+            const actualReductionReason = page.locator(this.workloadRowLocator + row + this.workloadReductionLocator + (i + 1) + ']/h4');
             const actualReductionHoursAndDate = page.locator(this.workloadRowLocator + row + this.workloadReductionLocator + (i + 1) + ']/span');
             const actualTotalReductions = page.locator(this.workloadRowLocator + row + this.totalReductionsLocator);
 

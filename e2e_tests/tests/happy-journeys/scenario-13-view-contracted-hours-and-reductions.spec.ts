@@ -41,6 +41,8 @@ describe('Happy Path - Scenario 13 - Able to view contracted hours and reduction
         await allocateToAProbationPractitionerPage.verifyReductions(page, 3, '6.5 hours');
         await allocateToAProbationPractitionerPage.clickViewWorkload(page, 3);
         await allocateToAProbationPractitionerPage.verifyActiveReductions(page, 3, '6.5 hours a week', [['PQIP 30M PT 3 or 4 RKMs 28-30 Months', '6.5 hours a week until 1 July 2028']])
+
+        await allocateToAProbationPractitionerPage.screenshotContractedHoursAndReductions(mode, page);
     });
         test.afterAll(async () => {
         await resetAllScenarios();
