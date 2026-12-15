@@ -73,7 +73,25 @@
                   "bs": 0,
                   "cs": 2,
                   "ds": 0
-                }
+                },
+                "reductions": [
+                    {
+                        "reductionHours": 2.0,
+                        "startDate": "2026-10-01",
+                        "endDate": "2026-12-05",
+                        "reductionType": "PQiP 21 Standard 18-21 mths",
+                        "reductionStatus": "ACTIVE",
+                        "contractedHours": 37
+                    },
+                    {
+                        "reductionHours": 5.0,
+                        "startDate": "2026-10-01",
+                        "endDate": "2027-06-30",
+                        "reductionType": "Mentoring-mid 3 5 Standard 0-6 mths",
+                        "reductionStatus": "ACTIVE",
+                        "contractedHours": 37
+                    }
+                ]
               }
             ],
             "N03D01": [],
@@ -146,7 +164,17 @@
                   "bs": 0,
                   "cs": 2,
                   "ds": 0
-                }
+                },
+                "reductions": [
+                    {
+                        "reductionHours": 6.5,
+                        "startDate": "2026-10-01",
+                        "endDate": "2028-07-01",
+                        "reductionType": "PQIP 30M PT 3 or 4 RKMs 28-30 Months",
+                        "reductionStatus": "ACTIVE",
+                        "contractedHours": 35
+                    }
+                ]
               },
               {
                 "code": "N01A022",
@@ -838,7 +866,25 @@
                   "bs": 0,
                   "cs": 2,
                   "ds": 0
-                }
+                },
+                "reductions": [
+                    {
+                        "reductionHours": 2.0,
+                        "startDate": "2026-10-01",
+                        "endDate": "2026-12-05",
+                        "reductionType": "PQiP 21 Standard 18-21 mths",
+                        "reductionStatus": "ACTIVE",
+                        "contractedHours": 37
+                    },
+                    {
+                        "reductionHours": 5.0,
+                        "startDate": "2026-10-01",
+                        "endDate": "2027-06-30",
+                        "reductionType": "Mentoring-mid 3 5 Standard 0-6 mths",
+                        "reductionStatus": "ACTIVE",
+                        "contractedHours": 37
+                    }
+                ]
               }
             ],
             "N03D01": [],
@@ -911,7 +957,17 @@
                   "bs": 0,
                   "cs": 2,
                   "ds": 0
-                }
+                },
+                "reductions": [
+                    {
+                        "reductionHours": 6.5,
+                        "startDate": "2026-10-01",
+                        "endDate": "2028-07-01",
+                        "reductionType": "PQIP 30M PT 3 or 4 RKMs 28-30 Months",
+                        "reductionStatus": "ACTIVE",
+                        "contractedHours": 35
+                    }
+                ]
               },
               {
                 "code": "N01A022",
