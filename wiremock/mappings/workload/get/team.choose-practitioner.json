@@ -87,7 +87,7 @@
                         "reductionHours": 5.0,
                         "startDate": "2026-10-01",
                         "endDate": "2027-06-30",
-                        "reductionType": "Mentoring-mid 3 5 Standard 0-6 mths",
+                        "reductionType": "Mentoring-mid 3 Standard 0-6 mths",
                         "reductionStatus": "ACTIVE",
                         "contractedHours": 37
                     }
@@ -880,7 +880,7 @@
                         "reductionHours": 5.0,
                         "startDate": "2026-10-01",
                         "endDate": "2027-06-30",
-                        "reductionType": "Mentoring-mid 3 5 Standard 0-6 mths",
+                        "reductionType": "Mentoring-mid 3 Standard 0-6 mths",
                         "reductionStatus": "ACTIVE",
                         "contractedHours": 37
                     }

@@ -11,9 +11,7 @@ describe('Happy Path - Scenario 13 - Able to view contracted hours and reduction
         @smoke @regression @e2e @wfp-3303`, async ({ regionsPage, pduPage,
         selectYourTeamsPage, yourTeamsPage,
         unallocatedCasesPage, caseSummaryPage,
-        allocateToAProbationPractitionerPage,
-        youAreAllocatingPage, reviewYourAllocationNotesPage,
-        allocateTheCasePage, caseAllocatedPage, page }, testInfo) => {
+        allocateToAProbationPractitionerPage, page }, testInfo) => {
 
         const mode = getRunMode(testInfo);
         await regionsPage.completeRegionsPage(mode, page);
@@ -28,7 +26,7 @@ describe('Happy Path - Scenario 13 - Able to view contracted hours and reduction
         await allocateToAProbationPractitionerPage.verifyReductions(page, 1, '7 hours');
         await allocateToAProbationPractitionerPage.clickViewWorkload(page, 1);
         await allocateToAProbationPractitionerPage.verifyActiveReductions(page, 1, '7 hours a week', [['PQiP 21 Standard 18-21 mths', '2 hours a week until 5 December 2026'], 
-                                                                                                      ['Mentoring-mid 3 5 Standard 0-6 mths', '5 hours a week until 30 June 2027']])
+                                                                                                      ['Mentoring-mid 3 Standard 0-6 mths', '5 hours a week until 30 June 2027']])
 
         // Verify second row's (Coco Pint) hours and reductions
         await allocateToAProbationPractitionerPage.verifyContractedHours(page, 2, '-');

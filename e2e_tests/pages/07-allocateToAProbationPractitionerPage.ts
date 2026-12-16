@@ -90,8 +90,6 @@ export class allocateToAProbationPractitionerPage {
             const actualReductionHoursAndDate = page.locator(this.workloadRowLocator + row + this.workloadReductionLocator + (i + 1) + ']/span');
             const actualTotalReductions = page.locator(this.workloadRowLocator + row + this.totalReductionsLocator);
 
-            const jimmy = actualTotalReductions.innerText();
-
             await expect (actualReductionReason).toHaveText(expectedReductionReason);
             await expect (actualReductionHoursAndDate).toHaveText(expectedReductionHoursAndDate);
             await expect (actualTotalReductions).toHaveText(expectedTotal);
