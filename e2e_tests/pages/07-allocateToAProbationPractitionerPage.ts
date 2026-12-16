@@ -63,14 +63,14 @@ export class allocateToAProbationPractitionerPage {
 
     async verifyContractedHours(page: Page, row: number, expectedContractedHours: string) {
 
-        const contractedHours = page.locator(this.workloadRowLocator + row + ']/td[8]');
-        await expect(contractedHours).toHaveText(expectedContractedHours);
+        const actualContractedHours = page.locator(this.workloadRowLocator + row + ']/td[8]');
+        await expect(actualContractedHours).toHaveText(expectedContractedHours);
     }
 
     async verifyReductions(page: Page, row: number, expectedReductions: string) {
 
-        const contractedHours = page.locator(this.workloadRowLocator + row + ']/td[9]');
-        await expect(contractedHours).toHaveText(expectedReductions);
+        const actualReductions = page.locator(this.workloadRowLocator + row + ']/td[9]');
+        await expect(actualReductions).toHaveText(expectedReductions);
     }
 
     async clickViewWorkload(page: Page, row: number) {
